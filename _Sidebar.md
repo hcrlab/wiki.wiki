@@ -64,7 +64,6 @@
       * [Troubleshooting](./Robots%3A-PR2%3A-Troubleshooting)
       * [Usage Guide](./Robots%3A-PR2%3A-Usage-Guide)
       * [Wireless Problems](./Robots%3A-PR2%3A-Wireless-Problems)
-      * [With Hydro](./Robots%3A-PR2%3A-With-Hydro)
       * [With Indigo](./Robots%3A-PR2%3A-With-Indigo)
       * [motorconf](./Robots%3A-PR2%3A-motorconf)
     * Turtlebot
@@ -72,7 +71,6 @@
   * Software Engineering
     * [Code Coverage](./Software-Engineering%3A-Code-Coverage)
     * [Continuous Integration](./Software-Engineering%3A-Continuous-Integration)
-    * [Hydro Migration](./Software-Engineering%3A-Hydro-Migration)
     * [Managing Workspace](./Software-Engineering%3A-Managing-Workspace)
     * [Python Modules](./Software-Engineering%3A-Python-Modules)
     * [ROS Logging](./Software-Engineering%3A-ROS-Logging)
