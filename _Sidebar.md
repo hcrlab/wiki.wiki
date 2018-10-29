@@ -5,6 +5,7 @@
     * [Papers](./Academia%3A-Papers)
     * [Posters](./Academia%3A-Posters)
     * [Reviews](./Academia%3A-Reviews)
+    * [Advice](./Academia%3A-Advice)
   * Applications
     * [Leg Detector](./Applications%3A-Leg-Detector)
     * [MongoDB](./Applications%3A-MongoDB)
