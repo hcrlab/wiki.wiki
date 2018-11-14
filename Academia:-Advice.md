@@ -5,6 +5,7 @@
 * [How To Write a Good (no, Great) PhD Dissertation](https://www.cs.cmu.edu/~priya/ICSOC-PhDSymp-2006-dist.pdf) by Priya Narasimhan
 * [Five Steps to Writing an Outstanding PhD Thesis](https://finishyourthesis.com/writing-a-thesis-proposal/) by Dora Farkas
 * [Getting What You Came For](https://www.amazon.com/Getting-What-You-Came-Students/dp/0374524777) by Robert Peters
+* [Twenty things I wish I’d known when I started my PhD](https://www.nature.com/articles/d41586-018-07332-x)
 
 ## Working with undergraduates
 
