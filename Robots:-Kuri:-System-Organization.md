@@ -1,7 +1,7 @@
 ## Helpful Links
 
-[KuriRobot GitHub Org](https://github.com/kurirobot)
-[MayfieldRoboticsPublic GitHub Org](https://github.com/MayfieldRoboticsPublic)
+* [KuriRobot GitHub Org](https://github.com/kurirobot)
+* [MayfieldRobotics Public GitHub Org](https://github.com/MayfieldRoboticsPublic)
 
 ## Helpful Filesystem Locations
 
