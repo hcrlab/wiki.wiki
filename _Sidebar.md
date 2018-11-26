@@ -52,6 +52,8 @@
       * [Resources](./Robots%3A-Fetch%3A-Resources)
       * [Using Non  Fetch Packages](./Robots%3A-Fetch%3A-Using-Non--Fetch-Packages)
     * [Kubi](./Robots%3A-Kubi)
+    * Kuri
+      * [System Organization](./Robots:-Kuri:-System-Organization)
     * PR2
       * [Accessing Servers](./Robots%3A-PR2%3A-Accessing-Servers)
       * [Backpack Configuration](./Robots%3A-PR2%3A-Backpack-Configuration)
