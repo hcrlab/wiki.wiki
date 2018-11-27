@@ -24,6 +24,7 @@ vim Caddyfile
 ```
 localhost:8001
 cors
+tls off
 ```
 
 Now to serve the URDF, just run Caddy:
