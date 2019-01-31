@@ -11,8 +11,6 @@
 
 * `/etc/init/gizmo.conf`: Starts gizmo, which in turn builds and runs the launch configuration for the robot's ROS components. Sets up ROS env variables before running `gizmo`
 
-  - You can `sudo service gizmo stop|start` if you want to run a launch manually 
-
 * `/opt/gizmo`: The build space for most of Mayfield's ROS software
 
 * `/mayfield/data/.ros/log/`: typical ROS logging directory
