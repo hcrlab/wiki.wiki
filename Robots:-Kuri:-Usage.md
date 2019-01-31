@@ -8,6 +8,31 @@ Indigo is installed in the usual location, `/opt/ros/indigo`, but you'll want to
 
     source /opt/gizmo/setup.bash
 
+## Building a workspace
+
+Kuri's default build system is `catkin_make`.
+
+## File Transfer
+
+Kuri doesn't have apt sources configured, and it generally would not be wise to mess with the package configuration. You won't be able to install comfortable tooling (unless you want to do it from source), so you may want to develop on another machine and copy files to the robot as needed.
+
+Use [`rsync`](https://linux.die.net/man/1/rsync) for this.
+
+    rsync -havz ~/catkin_ws/src username@panang.hcrlab.cs.washington.edu:catkin_ws/src   
+
+## Running ROS Code on the Robot
+
+* Ensure that the default software is stopped (disable gizmo with the instructions below).
+* Make sure the firewall is open for ROS ports
+* Make sure you've exported a reasonable value for `ROS_HOSTNAME` in every on-robot shell you'll be using
+````
+export ROS_HOSTNAME=panang.hcrlab.cs.washington.edu
+````
+
+And remember to point any external computer's `ROS_MASTER_URI` at the robot's hostname.
+
+    export ROS_MASTER_URI=http://panang.hcrlab.cs.washington.edu:11311
+
 ## Change Hostname
 
 In addition to configuring `/etc/hostname` and `/etc/hosts`, if you want to interact with the robot's default ROS stack, you'll need to make sure Gizmo knows about the correct hostname when it launches the core. If you don't it'll use the output of the `hostname` command, which won't be reachable on the university network.
@@ -34,4 +59,16 @@ Uncomment the "two-way ROS comms" line to open up ROS ports
 
 To enable it again
 
-   sudo service gizmo start
+    sudo service gizmo start
+
+This persists across reboots.
+
+## Configure networking
+
+Kuri uses connman (as opposed to something like Network Manager). The primary user interface is [`connmanctl`](https://www.mankier.com/1/connmanctl). The Arch [guide to connman](https://wiki.archlinux.org/index.php/ConnMan) is helpful.
+
+### Add network
+
+    sudo connmanctl scan wifi
+    sudo connmanctl services list
+    sudo connmanctl connect <connman ID of desired network>
