@@ -15,6 +15,10 @@ Kuri's default build system is `catkin_make`.
 In order to link against the built-in packages, your workspace needs to overlay `/opt/gizmo`. This process is described in
 the second part of [this tutorial](http://wiki.ros.org/catkin/Tutorials/workspace_overlaying).
 
+catkin_make advice
+
+* It can be difficult to force a particular package to not be built in a workspace. If blacklisting and `CATKIN_IGNORE` files fail you, it may be because there are lingering binaries under `devel/share/<package>`. Just delete them. If all else fails, you can remove the package from the workspace, then remove the `build` and `devel` folders and rebuild.
+
 ## File Transfer
 
 Kuri doesn't have apt sources configured, and it generally would not be wise to mess with the package configuration. You won't be able to install comfortable tooling (unless you want to do it from source), so you may want to develop on another machine and copy files to the robot as needed.
