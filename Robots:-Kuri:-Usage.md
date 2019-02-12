@@ -62,13 +62,19 @@ Uncomment the "two-way ROS comms" line to open up ROS ports
 
 ## Disable default software (gizmo)
 
+To temporarily stop the service
+
     sudo service gizmo stop
 
 To enable it again
 
     sudo service gizmo start
 
-This persists across reboots.
+To stop the service from running on boot 
+
+    echo manual | sudo tee /etc/init/gizmo.override
+
+Remove the file to reenable.
 
 ## Configure networking
 
