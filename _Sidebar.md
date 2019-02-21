@@ -53,7 +53,7 @@
       * [Using Non  Fetch Packages](./Robots%3A-Fetch%3A-Using-Non--Fetch-Packages)
     * [Kubi](./Robots%3A-Kubi)
     * FRANKA Panda
-      * [Setup](./Robots:%3A-Panda:%3A-Setup)
+      * [Setup](./Robots:-Panda:-Setup)
     * Kuri
       * [System Organization](./Robots:-Kuri:-System-Organization)
       * [Usage](./Robots:-Kuri:-Usage)
