@@ -35,7 +35,7 @@
     * [Installing ROS](./Resources%3A-Installing-ROS)
     * Kinect
       * [Audio](./Resources%3A-Kinect%3A-Audio)
-      * [Audio](./Resources%3A-Kinect%3A-Calibration)
+      * [Calibration](./Resources%3A-Kinect%3A-Calibration)
       * [Launch](./Resources%3A-Kinect%3A-Launch)
       * [Using OpenNI](./Resources%3A-Kinect%3A-Using-OpenNI)
     * PCL
