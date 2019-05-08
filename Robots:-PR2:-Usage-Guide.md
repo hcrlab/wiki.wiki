@@ -3,27 +3,25 @@ Usage guide for the PR2
 
 Starting the robot
 ---
-1. Open a terminal and ssh into the robot: `ssh USER@mayarobot-wired`
+1. Open a terminal and ssh into the robot: `ssh USER@rosie.hcrlab.cs.washington.edu`
 2. Before using the robot you need to "claim" it so that other people aren't using it simultaneously. Enter the command `robot claim` to do this. If someone else is listed as using the robot, you can steal the robot from them as long as they have stopped using it. 
-3. After claiming the robot, you can run `robot start` to start the processes that are prerequisites for moving and sensing. 
-4. Once `robot start` completes, you can open a new terminal and enter `setrobot c1` in order to run commands from your terminal on the robot without having to ssh in.
+3. Press the `start` button on the wireless run-stop and make sure the run-stop button on PR2's back is popped out. (To pop out button, twist to the right and let go)
+4. You can now run `robot start` to start the processes that are prerequisites for moving and sensing. Once completed you should see PR2 do its calibration dance.
+    * Wait 1-2 minutes for PR2 to begin its calibration dance. If it does not start calibrating after 2 minutes, push the run-stop button on PR2's back and then pop it out.
+    * If PR2 still is not calibrating, then follow step 5 and run `rosrun rqt_pr2_dashboard rqt_pr2_dashboard`. A separate dashboard window will appear. The dashboard has a gear icon at the top. Click on it and select "Reset Motors" from the dropdown menu. The background of the gear icon should turn from red to green.
+5. Once `robot start` completes, you can open a new terminal and enter `setrobot c1` in order to run commands from your terminal on the robot without having to ssh in.
 
-Enabling robot movement
+Enabling perception using the realsense
 ---
-1. Press "Start" on the physical wireless run-stop device after `robot start` is complete. This unlocks the motors of the robot so it can move.
-2. It is still necessary to reset the motors before you can use them. 
-  - In a terminal that is pointed at the robot using `setrobot c1`, run `rosrun rqt_pr2_dashboard rqt_pr2_dashboard`. A separate dashboard window will appear.
-  - The dashboard has a gear icon at the top. Click on it and select "Reset Motors" from the dropdown menu. The background of the gear icon should turn from red to green.
-  - The dashboard is also useful for checking the status of the robot using the logs and diagnostics displays. 
-3. After resetting the motors, the robot is ready to move. Movement commands from your code and from programs on Robot Web Server should work. 
+You will need to start the head-mounted realsense separately. README in process...
 
 Enabling perception using the kinect
 ---
-You may need to start the head-mounted kinect separately. See the readme titled [[Launching the Kinect | Resources: Kinect: Launch]].
+You will need to start the head-mounted kinect separately. See the readme titled [[Launching the Kinect | Resources: Kinect: Launch]].
 
-Stopping the robot
+Shutting down the robot
 ---
-1. You need to stop and release the robot after using it. 
-2. On a terminal ssh'ed into the robot, run `robot stop`. 
-3. Press "Stop" on the physical wireless run-stop device.
-4. Run `robot release` to release control of the robot.
+1. On a terminal ssh'ed into the robot, run `robot stop`. 
+2. Press "Stop" on the physical wireless run-stop device and push the run-stop button on PR2's back.
+3. Run `robot release` to release control of the robot.
+4. Run `sudo pr2-shutdown` to shutdown PR2. Once the red light disappears on PR2's base you can flip the power switch on the back.
