@@ -62,6 +62,7 @@
       * [Accessing Servers](./Robots%3A-PR2%3A-Accessing-Servers)
       * [Backpack Configuration](./Robots%3A-PR2%3A-Backpack-Configuration)
       * [Calibration](./Robots%3A-PR2%3A-Calibration)
+      * [Launching Realsense Camera](./Robots%3A-PR2%3A-Launching-Realsense-Camera)
       * [Network Setup](./Robots%3A-PR2%3A-Network-Setup)
       * [Replacing Batteries](./Robots%3A-PR2%3A-Replacing-Batteries)
       * [Robot Command](./Robots%3A-PR2%3A-Robot-Command)
