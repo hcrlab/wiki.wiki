@@ -70,6 +70,6 @@ If you do not want point cloud data, remove `enable_pointcloud:=true` from the c
 
 If you followed the instructions in the [Prerequisites for Visualizing Realsense Data](#prerequisites-for-visualizing-realsense-data) and the [Launching Realsense](#launching-realsense) sections respectively you can now visualize the realsense data in Rviz!
 
-First make sure you are using the [Recommended `.bashrc`](https://github.com/hcrlab/wiki/wiki/Development-Environment%3A-Recommended-bashrc/_edit#desktop-bashrc) on your local machine. 
+First make sure you are using the [Recommended `.bashrc`](https://github.com/hcrlab/wiki/wiki/Development-Environment:-Recommended-bashrc#desktop-bashrc) on your local machine. 
 
 Then run `setrobot c3` to set the `ROS_MASTER_URI` that of `c1`. Open Rviz and set the fixed frame to `base_link`. You can now add and visualize the realsense ros topics!
