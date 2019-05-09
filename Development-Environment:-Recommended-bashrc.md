@@ -35,6 +35,7 @@ PS1='\[\e[1;35m\][\h \w ($ROS_MASTER_HOST)]$ \[\e[m\]'
 
 # Run "setrobot sim" to go to simulation.
 # Run "setrobot c1" to connect to Rosie.
+# Run "setrobot c3" to connect to Rosie and access topics published on c3
 # Run "setrobot softshell" to connect to a turtlebot.
 # Note "setrobot c1" is equivalent to the realrobot command that is on most machines.
 function setrobot() {
@@ -47,13 +48,19 @@ function setrobot() {
     unset ROBOT;
     unset ROS_HOSTNAME;
     export ROS_MASTER_HOST=$1;
-    export ROS_MASTER_URI=http://mayarobot-wired:11311;
+    export ROS_MASTER_URI=http://rosie.hcrlab.cs.washington.edu:11311;
     export ROS_IP=`my_ip`;
-  elif [ "$1" = "mayarobot-wired" ]; then
+  elif [ "$1" = "c3" ]; then
+    unset ROBOT;
+    unset ROS_HOSTNAME;
+    export ROS_MASTER_HOST=$1;
+    export ROS_MASTER_URI=http://10.68.0.1:11311;
+    export ROS_IP=`my_ip`;
+  elif [ "$1" = "rosie.hcrlab.cs.washington.edu" ]; then
     unset ROBOT;
     unset ROS_HOSTNAME;
     export ROS_MASTER_HOST=c1;
-    export ROS_MASTER_URI=http://mayarobot-wired:11311;
+    export ROS_MASTER_URI=http://rosie.hcrlab.cs.washington.edu:11311;
     export ROS_IP=`my_ip`;
   else
     unset ROBOT;
