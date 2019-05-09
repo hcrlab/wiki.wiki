@@ -1,6 +1,6 @@
 # Launching PR2's Realsense Camera
 
-PR2's realsense runs on a computer called `c3`. There are two ways to connect to `c3` and launch the realsense depending on your use case. If you want to visualize/get the data from the realsense on your local machine follow the instructions beginning from the section below, otherwise skip to the [Launching Realsense](#launching-realsense) section.
+PR2's realsense runs on a computer called `c3`. There are two ways to connect to `c3` and launch the realsense depending on your use case. If you want to visualize/get the data from the realsense on your local machine follow the instructions beginning from the section below, otherwise skip to the [Connecting to `c3` via WiFi](#connecting-to-c3-via-wifi) section.
 
 ## Prerequisites for Visualizing Realsense Data
 
@@ -19,13 +19,57 @@ Next you have to change the `IPv4 Settings` of your wired connection so that you
 <img src="https://raw.githubusercontent.com/hcrlab/wiki/master/pr2/img/pr2_ipv4_settings.jpg" width="34.5%" height="34.5%" />
 </p>
 
-Now make sure you can ping `c1` and `c3` and ssh into each computer:
+Now make sure you can ping `c1` and `c3`:
 
 ```shell
 $ ping 10.68.0.1 # c1
 $ ping 10.68.0.128 #c3
-$ ssh <USER>@10.68.0.1 # use the same user account you would use when ssh-ing into rosie.hcrlab.cs.washington.edu
-$ ssh c3@10.68.0.128 # see private wiki for password
 ```
 
+Next ssh in c1:
+
+```shell
+$ ssh <USER>@10.68.0.1 # Use the same user account you would use when ssh-ing into rosie.hcrlab.cs.washington.edu
+$ setrobot c3 # sets ROS_IP to 10.68.0.1 so that your local machine and c3 can use c1's master roscore while you are tethered to the robot
+```
+
+Follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot). It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again. 
+
+Now skip to the [Launching Realsense](#launching-realsense) section.
+
+## Connecting to `c3` via WiFi
+
+In order to connect to `c3` you first have to ssh into `c1`. Run the following commands:
+
+```shell
+$ ping rosie.hcrlab.cs.washington.edu # Make sure you can ping c1 before ssh-ing
+$ ssh <USER>@rosie.hcrlab.cs.washington.edu # ssh-ing into c1
+$ ping c3 # You should be able to ping c3 from c1
+$ ssh c3@c3 # See private wiki for password
+```
+
+Make sure you have started up the robot after ssh-ing into `c1`. The instructions are in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot).
+
 ## Launching Realsense
+
+If you want depth registered point cloud in addition to rgb images, run the following command in `c3`:
+
+```shell
+roslaunch realsense2_camera rs_rgbd.launch camera:=realsense enable_pointcloud:=true
+```
+
+Otherwise run:
+
+```shell
+roslaunch realsense2_camera rs_rgbd.launch camera:=realsense enable_pointcloud:=true
+```
+
+If you do not want point cloud data, remove `enable_pointcloud:=true` from the command
+
+## Visualizing Realsense Data
+
+If you followed the instructions in the [Prerequisites for Visualizing Realsense Data](#prerequisites-for-visualizing-realsense-data) and the [Launching Realsense](#launching-realsense) sections respectively you can now visualize the realsense data in Rviz!
+
+First make sure you are using the [Recommended `.bashrc`](https://github.com/hcrlab/wiki/wiki/Development-Environment%3A-Recommended-bashrc/_edit#desktop-bashrc) on your local machine. 
+
+Then run `setrobot c3` to set the `ROS_MASTER_URI` that of `c1`. Open Rviz and set the fixed frame to `base_link`. You can now add and visualize the realsense ros topics!
