@@ -61,7 +61,7 @@ roslaunch realsense2_camera rs_rgbd.launch camera:=realsense enable_pointcloud:=
 Otherwise run:
 
 ```shell
-roslaunch realsense2_camera rs_rgbd.launch camera:=realsense enable_pointcloud:=true
+roslaunch realsense2_camera rs_camera.launch camera:=realsense enable_pointcloud:=true
 ```
 
 If you do not want point cloud data, remove `enable_pointcloud:=true` from the command
