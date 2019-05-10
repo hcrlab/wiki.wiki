@@ -26,7 +26,7 @@ $ ping 10.68.0.1 # c1
 $ ping 10.68.0.128 #c3
 ```
 
-Then follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot) to turn on the robot. It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again.
+If you are unable to ping `c1` or `c3` trying turning off your WiFi.
 
 Next ssh in c1:
 
@@ -34,6 +34,8 @@ Next ssh in c1:
 $ ssh <USER>@10.68.0.1 # Use the same user account you would use when ssh-ing into rosie.hcrlab.cs.washington.edu
 $ setrobot c3 # sets ROS_IP to 10.68.0.1 so that your local machine and c3 can use c1's master roscore while you are tethered to the robot
 ```
+
+Then follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot) to turn on the robot. It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again.
 
 Now skip to the [Launching Realsense](#launching-realsense) section.
 
