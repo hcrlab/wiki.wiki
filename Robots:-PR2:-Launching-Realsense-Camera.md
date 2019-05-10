@@ -2,9 +2,7 @@
 
 PR2's realsense runs on a computer called `c3`. There are two ways to connect to `c3` and launch the realsense depending on your use case. If you want to visualize/get the data from the realsense on your local machine follow the instructions beginning from the section below, otherwise skip to the [Connecting to `c3` via WiFi](#connecting-to-c3-via-wifi) section.
 
-## Prerequisites for Visualizing Realsense Data
-
-First follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot) to turn on the robot. It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again. 
+## Prerequisites for Visualizing Realsense Data 
 
 If you want to visualize the data from the realsense camera on your personal machine you have to connect your machine to PR2's router via ethernet. Remove PR2's back cover; there will be bolts on either side of the head you must unscrew before pulling the back cover off. Once the back cover is removed you will see the router. Connect one end of the ethernet cable to the router and the other end to your local machine. 
 
@@ -21,12 +19,14 @@ Next you have to change the `IPv4 Settings` of your wired connection so that you
 <img src="https://raw.githubusercontent.com/hcrlab/wiki/master/pr2/img/pr2_ipv4_settings.jpg" width="34.5%" height="34.5%" />
 </p>
 
-Now make sure you can ping `c1` and `c3`:
+Turn the robot on and make sure you can ping `c1` and `c3`:
 
 ```shell
 $ ping 10.68.0.1 # c1
 $ ping 10.68.0.128 #c3
 ```
+
+Then follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot) to turn on the robot. It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again.
 
 Next ssh in c1:
 
