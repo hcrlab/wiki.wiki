@@ -4,6 +4,8 @@ PR2's realsense runs on a computer called `c3`. There are two ways to connect to
 
 ## Prerequisites for Visualizing Realsense Data
 
+First follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot) to turn on the robot. It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again. 
+
 If you want to visualize the data from the realsense camera on your personal machine you have to connect your machine to PR2's router via ethernet. Remove PR2's back cover; there will be bolts on either side of the head you must unscrew before pulling the back cover off. Once the back cover is removed you will see the router. Connect one end of the ethernet cable to the router and the other end to your local machine. 
 
 <p align="center">
@@ -33,11 +35,11 @@ $ ssh <USER>@10.68.0.1 # Use the same user account you would use when ssh-ing in
 $ setrobot c3 # sets ROS_IP to 10.68.0.1 so that your local machine and c3 can use c1's master roscore while you are tethered to the robot
 ```
 
-Follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot). It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again. 
-
 Now skip to the [Launching Realsense](#launching-realsense) section.
 
 ## Connecting to `c3` via WiFi
+
+Make sure the robot has started correctly. Follow all the steps in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot)
 
 In order to connect to `c3` you first have to ssh into `c1`. Run the following commands:
 
