@@ -2,6 +2,24 @@
 
 There is [sparse documentation](http://docs.freekuri.com) from Mayfield.
 
+## Disable/enable default software (gizmo)
+
+Kuri's default behavior runs as an init script called `gizmo`. In order to develop with the robot, this script must be disabled.
+
+To stop the service until the next reboot
+
+    sudo service gizmo stop
+
+To enable it again
+
+    sudo service gizmo start
+
+To stop the service from running on boot 
+
+    echo manual | sudo tee /etc/init/gizmo.override
+
+Remove the file to reenable.
+
 ## ROS Environment
 
 Indigo is installed in the usual location, `/opt/ros/indigo`, but you'll want to source the Mayfield install space:
@@ -59,22 +77,6 @@ Probably don't need to, but all the rules are under
     sudo vi /etc/iptables/rules.v4
 
 Uncomment the "two-way ROS comms" line to open up ROS ports
-
-## Disable default software (gizmo)
-
-To temporarily stop the service
-
-    sudo service gizmo stop
-
-To enable it again
-
-    sudo service gizmo start
-
-To stop the service from running on boot 
-
-    echo manual | sudo tee /etc/init/gizmo.override
-
-Remove the file to reenable.
 
 ## Configure networking
 
