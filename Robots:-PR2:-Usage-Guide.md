@@ -58,4 +58,5 @@ Shutting down the robot
 1. On a terminal ssh'ed into the robot, run `robot stop`. 
 2. Press "Stop" on the physical wireless run-stop device and push the run-stop button on PR2's back.
 3. Run `robot release` to release control of the robot.
-4. Run `sudo pr2-shutdown` to shutdown PR2. Once the red light disappears on PR2's base you can flip the power switch on the back.
+4. Run `sudo pr2-shutdown` to shutdown PR2. You will hear 4 sets of descending beeps. Once the red light disappears on PR2's base flip the DC breaker switch to the "off" position.
+5. Unplug the power cord from the outlet.
