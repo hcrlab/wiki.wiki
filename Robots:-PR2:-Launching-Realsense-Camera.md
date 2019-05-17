@@ -2,6 +2,8 @@
 
 PR2's realsense runs on a computer called `c3`. There are two ways to connect to `c3` and launch the realsense depending on your use case. If you want to visualize/get the data from the realsense on your local machine follow the instructions beginning from the section below, otherwise skip to the [Connecting to `c3` via WiFi](#connecting-to-c3-via-wifi) section.
 
+Make sure the robot is turned on. Follow the instructions in the [Starting the robot](https://github.com/hcrlab/wiki/wiki/Robots:-PR2:-Usage-Guide#starting-the-robot) section of the usage guide to turn on PR2. 
+
 ## Prerequisites for Visualizing Realsense Data 
 
 If you want to visualize the data from the realsense camera on your personal machine you have to connect your machine to PR2's router via ethernet. Remove PR2's back cover; there will be bolts on either side of the head you must unscrew before pulling the back cover off. Once the back cover is removed you will see the router. Connect one end of the ethernet cable to the router and the other end to your local machine. 
@@ -32,10 +34,11 @@ Next ssh in c1:
 
 ```shell
 $ ssh <USER>@10.68.0.1 # Use the same user account you would use when ssh-ing into rosie.hcrlab.cs.washington.edu
+$ robot claim
 $ setrobot c3 # sets ROS_IP to 10.68.0.1 so that your local machine and c3 can use c1's master roscore while you are tethered to the robot
 ```
 
-Then follow steps 2-4 in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot) to turn on the robot. It is important that you have run `setrobot c3` before starting up the robot so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again.
+Then follow the instructions in the instructions in the [Starting PR2 software and calibrating the joints](https://github.com/hcrlab/wiki/wiki/Robots:-PR2:-Usage-Guide#starting-pr2-software-and-calibrating-the-joints) section of the usage guide. It is important that you have run `setrobot c3` before running `robot start` so that the master `roscore` uses the correct `ROS_IP`. If you started the robot before typing `setrobot c3`, stop the robot with `robot stop`, run `setrobot c3` and start the robot again.
 
 Now ssh into `c3` and then skip to the [Launching Realsense](#launching-realsense) section:
 ```shell
@@ -44,7 +47,7 @@ $ ssh c3@10.68.0.128 # See private wiki for password
 
 ## Connecting to `c3` via WiFi
 
-First follow the instructions in the Starting the Robot section of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots%3A-PR2%3A-Usage-Guide#starting-the-robot).
+First follow the instructions in the first 3 sections of the [Usage Guide](https://github.com/hcrlab/wiki/wiki/Robots:-PR2:-Usage-Guide).
 
 In order to connect to `c3` you first have to ssh into `c1`. Run the following commands:
 
