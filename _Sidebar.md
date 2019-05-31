@@ -51,7 +51,7 @@
   * Robots
     * Fetch
       * [Resources](./Robots%3A-Fetch%3A-Resources)
-      * [Usage Tips](./Robots%3A-Fetch%3A-Usage-Tips
+      * [Usage Tips](./Robots%3A-Fetch%3A-Usage-Tips)
       * [Using Non  Fetch Packages](./Robots%3A-Fetch%3A-Using-Non--Fetch-Packages)
     * [Kubi](./Robots%3A-Kubi)
     * FRANKA Panda
