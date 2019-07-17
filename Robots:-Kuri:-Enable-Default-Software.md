@@ -1,4 +1,4 @@
-> This page collects a bunch of information available in separate parts of the wiki to make it easier for people to use Kuri's basic capabilities.
+> This page collects information available in separate parts of the wiki to make it easier for people to use Kuri's basic capabilities. Logins are in the private wiki, so this information needs to be distributed to anyone who doesn't have access to that repository.
 
 Kuri's default software can be turned off and on from within the robot's built in computer. Follow these steps to toggle the software. These steps will only work within the CSE network, as Kuri is configured to autoconnect to the `CSE-local` SSID. If you move the robot to another building, you'll have to use the app to connect the robot to another network. You can ask for the app login information to do this.
 
