@@ -57,6 +57,7 @@
     * FRANKA Panda
       * [Setup](./Robots:-Panda:-Setup)
     * Kuri
+      * [Enable Default Software](./Robots:-Kuri:-Enable-Default-Software)
       * [System Organization](./Robots:-Kuri:-System-Organization)
       * [Usage](./Robots:-Kuri:-Usage)
     * PR2
