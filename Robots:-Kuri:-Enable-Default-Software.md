@@ -13,5 +13,5 @@ Kuri's default software can be turned off and on from within the robot's built i
     sudo service gizmo start
     ````
     
-   This command needs to be run every time the robot is rebooted, as the default software is disable by default to make development easier.
+   This command needs to be run every time the robot is rebooted, as the default software is usually disabled to make development easier.
 
