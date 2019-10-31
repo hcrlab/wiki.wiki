@@ -96,3 +96,8 @@ First try:
 If that doesn't work, then do:
 
     sudo connmanctl config <connman ID of desired network> --autoconnect no
+
+If even that doesn't work, you have to manually delete the config files for the networks. Go into the connman config directory, and remove the appropriate files. Note that the connman ID here will be a substring of the full connman ID.
+
+    cd /var/liv/connman/
+    sudo rm -r <sub-connman ID>.config
