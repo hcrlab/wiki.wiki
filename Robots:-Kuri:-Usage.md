@@ -87,3 +87,12 @@ Kuri uses connman (as opposed to something like Network Manager). The primary us
     sudo connmanctl scan wifi
     sudo connmanctl services list
     sudo connmanctl connect <connman ID of desired network>
+
+### Remove network
+First try:
+
+    sudo connmanctl config <connman ID of desired network> --remove
+
+If that doesn't work, then do:
+
+    sudo connmanctl config <connman ID of desired network> --autoconnect no
