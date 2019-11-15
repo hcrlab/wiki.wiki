@@ -85,7 +85,7 @@ Kuri uses connman (as opposed to something like Network Manager). The primary us
 ### Add network
 
     sudo connmanctl scan wifi
-    sudo connmanctl services list
+    sudo connmanctl services
     sudo connmanctl connect <connman ID of desired network>
 
 ### Remove network
