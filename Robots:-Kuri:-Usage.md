@@ -99,5 +99,5 @@ If that doesn't work, then do:
 
 If even that doesn't work, you have to manually delete the config files for the networks. Go into the connman config directory, and remove the appropriate files. Note that the connman ID here will be a substring of the full connman ID.
 
-    cd /var/liv/connman/
+    cd /var/lib/connman/
     sudo rm -r <sub-connman ID>.config
