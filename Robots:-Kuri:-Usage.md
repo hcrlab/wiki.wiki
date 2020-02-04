@@ -78,6 +78,12 @@ Probably don't need to, but all the rules are under
 
 Uncomment the "two-way ROS comms" line to open up ROS ports
 
+## Installing Additional Packages
+
+You will likely want to install convenience software like `tmux`. However, the Kuri has an empty `/etc/apt/sources.list` file, and therefore does not know where to look to install standard packages. To solve this, copy the text from [here](https://gist.github.com/justbuchanan/d045498c95fa1cd2dc70) to `/etc/apt/sources.list`, and then run `sudo apt-get update`. You should now be able to install standard packages available on Ubuntu 14.04.
+
+To install catkin tools in order to use `catkin build` instead of `catkin_make`, run `sudo pip install -U catkin_tools`.
+
 ## Configure networking
 
 Kuri uses connman (as opposed to something like Network Manager). The primary user interface is [`connmanctl`](https://www.mankier.com/1/connmanctl). The Arch [guide to connman](https://wiki.archlinux.org/index.php/ConnMan) is helpful.
