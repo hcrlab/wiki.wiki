@@ -107,3 +107,9 @@ If even that doesn't work, you have to manually delete the config files for the 
 
     cd /var/lib/connman/
     sudo rm -r <sub-connman ID>.config
+
+### Troubleshooting Networking
+
+- If even after running `sudo connmanctl scan wifi`, `sudo connmanctl services` still returns nothing, you can use `sudo iwlist wlan0 scan | grep "ESSID"` to run a lower-level wifi scan. After that, `sudo connmanctl services` should list the right services.
+- If you do not have connman installed (or cannot install connman) and have network manager installed instead, use `nmcli` to connect to wifi, as documented [here](https://docs.ubuntu.com/core/en/stacks/network/network-manager/docs/configure-wifi-connections). Alternatively, if you have wpa-supplicant installed you should be able to use that to connect to wifi.
+- If you have neither connman not network manager installed and cannot install them (this is very rare), you can use a combination of lower-level tools to connect to wifi (this only works for networks with WEP authentication, not WPA). Run `sudo ifconfig -a` to find the name of your wifi device (typically `wlan0`), then run `sudo ifconfig wlan0 up` to turn the wifi device on, then run `sudo iwlist wlan0 scan | grep "ESSID"` to list the names of visible networks, then run `iwconfig wlan0 essid WIFI_NETWORK_HERE key PASSWORD_HERE` with the appropriate name and password to connect to the wifi network, and finally run `sudo dhclient wlan0` to obtain an IP address. See [this thread](https://askubuntu.com/questions/294257/connect-to-wifi-network-through-ubuntu-terminal) for more details.
