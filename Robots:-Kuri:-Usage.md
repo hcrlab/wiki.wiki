@@ -20,6 +20,10 @@ To stop the service from running on boot
 
 Remove the file to reenable.
 
+### Debugging the default software
+
+Logs from the default software are stored in `/var/log/upstart/{SERVICE_NAME}.log`. The startup routine requires multiple pre-requisite services (such as `gizmo-fw`) to fully run before it can start `gizmo`. Therefore, if `/var/log/upstart/gizmo.log` does not explain why the startup software did not launch, look into `/etc/init/gizmo.conf` to see what prior startup services it waits on, and check their logs, and so on. (Note that these log files are **appended** to, so the newest logs will be at the bottom).
+
 ## ROS Environment
 
 Indigo is installed in the usual location, `/opt/ros/indigo`, but you'll want to source the Mayfield install space:
