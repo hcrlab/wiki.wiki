@@ -64,9 +64,16 @@ And remember to point any external computer's `ROS_MASTER_URI` at the robot's ho
 
 ## Change Hostname
 
-In addition to configuring `/etc/hostname` and `/etc/hosts`, if you want to interact with the robot's default ROS stack, you'll need to make sure Gizmo knows about the correct hostname when it launches the core. If you don't it'll use the output of the `hostname` command, which won't be reachable on the university network.
+In addition to configuring `/etc/hostname` and `/etc/hosts`, if you want to interact with the robot's default ROS stack, you'll need to make sure gizmo knows about the correct hostname when it launches the core. If you don't it'll use the output of the `hostname` command, which won't be reachable on the university network.
 
-Edit `/etc/init/gizmo.conf` and add `export ROS_HOSTNAME=hostname.cs.washington.edu`
+Edit `/etc/init/gizmo.conf` to add the following lines (after the `rosclean` commands), where you set `gizmo_test_hostname` to your robot's hostname. This command sets the robot's hostname **if** it is reachable, but otherwise does not. This enables the robot to still launch its default software even if it is not connected to wifi.
+
+```
+gizmo_test_hostname="panang.hcrlab.cs.washington.edu"
+if ping -c 1 -W 1 $gizmo_test_hostname; then
+  export ROS_HOSTNAME=$gizmo_test_hostname
+fi
+```
 
 ## Disable firewall (temporary)
 
