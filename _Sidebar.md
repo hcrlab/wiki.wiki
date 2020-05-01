@@ -33,7 +33,7 @@
     * [Cheatsheet](./Resources%3A-Cheatsheet)
     * [Geometry](./Resources%3A-Geometry)
     * [Installing ROS](./Resources%3A-Installing-ROS)
-      * [Installing ROS Using a VM](./Resources%3A-Installing-ROS%3A-on-a-Virtual-Machine)
+      * [Installing ROS Using a VM](./Resources%3A-Installing-ROS%3A-Installing-ROS-on-a-Virtual-Machine)
     * Kinect
       * [Audio](./Resources%3A-Kinect%3A-Audio)
       * [Calibration](./Resources%3A-Kinect%3A-Calibration)
