@@ -26,4 +26,4 @@
 * Review and approve submissions as quickly as possible. The same day that the batch completes is preferable. Workers can see how long your account takes to pay on average, and naturally prefer requesters that pay promptly.
 * Don't reject a HIT based on work time alone. There are outlier workers that are both quick and effective.
 * Give precise explanations for rejections. Example: "Responded to open ended question #3 with 'OKAY', which did not answer the question". Reference the criteria you ideally outlined in your instructions.
-* Compensate people who report bugs, and give the benefit of the doubt. People 
+* Compensate people who report bugs, and give the benefit of the doubt. If they weren't able to submit the HIT, you may have to create a special compensation HIT for them to complete. This can be a blank page with a sentence saying sorry and thanks for emailing with 0.00 compensation, then bonus the worker the right amount manually.
