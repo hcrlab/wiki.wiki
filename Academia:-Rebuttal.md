@@ -1,0 +1,6 @@
+Some guides on how to make a rebuttal. Although these guides are from different research areas, such as HCI, they contain useful information for reviews in CS and engineering-related fields.
+
+- [Writing Rebuttals](https://sites.umiacs.umd.edu/elm/2016/11/19/writing-rebuttals/), a blog post by Niklas Elmqvist from the University of Maryland, includes the definition of _what a rebuttal is_ with practical strategies on how to write it.
+- [My Rebuttal-Writing Process for HCI Venues](https://cs.stanford.edu/~merrie/merrie_rebuttal_tips.pdf), a blog post by Meredith Morris from Microsoft Research and the University of Washington, giving a comforting overview on how to approach reviews and the rebuttal process, including _sleeping on it_ and _not venting out on social media_ when feeling frustrated. It also contains ways to address reviewers comments in the rebuttal. 
+- [Jeff’s Rebuttal Guide](http://jeffreybigham.com/blog/2019/jeffs-rebuttal-guide.html), a blog post by Jeffrey P. Bigham from CMU containing tips, template, and rebuttal examples.
+- [SIGCHI Rebuttals - Some Suggestions to Write Them](http://albrecht-schmidt.blogspot.com/2012/11/sigchi-rebuttals-some-suggestions-to.html), a blog post by Albrecht Schmidt from the University of Munich with a general summary on how to approach a rebuttal. 
