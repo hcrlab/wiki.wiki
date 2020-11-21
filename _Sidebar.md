@@ -5,6 +5,7 @@
     * [Papers](./Academia%3A-Papers)
     * [Posters](./Academia%3A-Posters)
     * [Reviews](./Academia%3A-Reviews)
+    * [Rebuttal](./Academia%3A-Rebuttal)
     * [Using Amazon Mechanical Turk](./Academia%3A-Using-Amazon-Mechanical-Turk)
     * [Advice](./Academia%3A-Advice)
   * Applications
