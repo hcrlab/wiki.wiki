@@ -2,6 +2,12 @@
 
 There is [sparse documentation](http://docs.freekuri.com) from Mayfield.
 
+## Connect via Serial
+
+Assuming you've either [built a UART-to-USB](https://github.com/KuriRobot/Kuri-Documentation/blob/master/guides/hardware/debug-cable.md) cable or bought a USB UART emulator cable, once they're connected to the motherboard, run screen on your development machine:
+
+    sudo screen /dev/ttyUSB0 115200
+
 ## Disable/enable default software (gizmo)
 
 Kuri's default behavior runs as an init script called `gizmo`. In order to develop with the robot, this script must be disabled.
