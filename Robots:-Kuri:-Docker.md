@@ -24,8 +24,9 @@ sudo service docker start
 
 You can now run any version of ROS inside a container. See [OSRF's official base-images](https://hub.docker.com/_/ros) as a starting point. Note that communication between nodes running on different versions of ROS is contingent upon the nodes sharing message definitions for the topic. In practice, most core messages have not changed in ROS1 versions since Indigo.
 
-Extensions of `ros:<release>` images typically look like:
+Here's an example extension of the `ros:melodic` image:
 ```
+FROM ros:melodic
 RUN apt update && \
 apt-get install -y -qq iputils-ping \
 libboost-all-dev \
