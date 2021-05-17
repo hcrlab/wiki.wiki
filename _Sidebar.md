@@ -66,7 +66,6 @@
       * [System Organization](./Robots:-Kuri:-System-Organization)
       * [Tensorflow Lite](./Robots:-Kuri:-Tensorflow-Lite)
       * [Usage](./Robots:-Kuri:-Usage)
-
     * PR2
       * [Accessing Servers](./Robots%3A-PR2%3A-Accessing-Servers)
       * [Backpack Configuration](./Robots%3A-PR2%3A-Backpack-Configuration)
