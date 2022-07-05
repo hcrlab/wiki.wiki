@@ -83,7 +83,7 @@ class MyNodeTest : public ::testing::Test {
       : node_handle_(),
         publisher_(
             node_handle_.advertise<Feedback>(
-                "/input_topic", 5)),
+                "/input_topic", 5, true)),
         subscriber_(
             node_handle_.subscribe("/output_topic", 5,
                                    &MyNodeTest::Callback,
